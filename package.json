@@ -1,0 +1,26 @@
+{
+  "name": "solana-rent-calculator",
+  "version": "1.0.0",
+  "description": "Compute Solana rent-exempt minimums offline, including the 128-byte account overhead and the two accounts a program deploy pays for.",
+  "type": "module",
+  "main": "rent.js",
+  "bin": {
+    "solana-rent": "rent.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "solana",
+    "rent",
+    "rent-exempt",
+    "lamports",
+    "anchor"
+  ],
+  "license": "MIT",
+  "files": [
+    "rent.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
